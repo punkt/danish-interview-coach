@@ -1,0 +1,14 @@
+node_modules
+.next
+.env*.local
+.env
+next-env.d.ts
+*.tsbuildinfo
+# the cost log of older versions
+/.data/
+# your own prompt versions (see prompts/README.md)
+/prompts.local/
+# saved feedback reports (stay on this computer)
+/reports/
+# macOS folder metadata
+.DS_Store

@@ -1,0 +1,39 @@
+{
+  "name": "danish-interview-coach",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Practise a Danish job interview: Nebius writes three questions from the job ad and your CV, ElevenLabs runs the interview by voice with follow-ups, and you get feedback on your language.",
+  "license": "MIT",
+  "scripts": {
+    "setup": "node scripts/setup.mjs",
+    "dev": "next dev -H 127.0.0.1",
+    "build": "next build",
+    "start": "next start -H 127.0.0.1",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "check": "npm run typecheck && npm test && npm run build",
+    "customize-prompt": "node scripts/customize-prompt.mjs"
+  },
+  "dependencies": {
+    "@elevenlabs/react": "^1.25.0",
+    "next": "^16.5.0",
+    "openai": "^7.69.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "unpdf": "^2.2.3",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.7",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "typescript": "^5.9.3",
+    "vitest": "^5.1.2"
+  },
+  "engines": {
+    "node": ">=20.6"
+  },
+  "allowScripts": {
+    "fsevents@2.3.3": true
+  }
+}
