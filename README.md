@@ -8,7 +8,6 @@ For developers, engineers and architects interviewing in Denmark.
 [![Licence: MIT](https://img.shields.io/badge/licence-MIT-blue)](LICENSE)
 ![Runs locally](https://img.shields.io/badge/runs-locally-informational)
 
-<!-- When your demo video is ready, point this link at it and add a "▶ Watch the demo" line under the image. -->
 [![Danish Interview Coach: the interviewer asks in Danish, you answer, the report corrects your Danish](docs/images/poster.svg)](samples/sample_report_fictional.md)
 
 **Your skills got you the interview. Now practise saying it in Danish.**
@@ -17,6 +16,10 @@ Most of us who moved to Denmark for tech can explain our work brilliantly in Eng
 interview switches to Danish. Danish Interview Coach gives you a safe place to rehearse that moment, as often as you
 like, before it counts: a voice interviewer that asks about *your* CV for the *real* job ad, and an honest report on your
 Danish afterwards.
+
+![A practice from start to finish: the setup screen, the introduction structure and questions, the interview with a language tip, and the report](docs/images/demo.gif)
+
+*A practice from start to finish, with a fictional job, CV and answers.*
 
 **[📄 See a sample report](samples/sample_report_fictional.md)**
 
